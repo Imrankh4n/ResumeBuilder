@@ -2,6 +2,7 @@
 
 import { Button } from "@relume_io/relume-ui";
 import React from "react";
+import image from "../../../Assets/deva-darshan-v0zwX1aPlHI-unsplash.jpg"
 
  function Header1() {
   return (
@@ -15,7 +16,7 @@ import React from "react";
             <p className="md:text-md">
               Joblant offers an innovative AI-powered service to revamp your
               resume and LinkedIn profile. Our expert reviews ensure your
-              application stands out in today's competitive job market.
+              application stands out in today's com petitive job market.
             </p>
             <div className="mt-6 flex flex-wrap gap-4 md:mt-8">
               <Button title="Get Started">Get Started</Button>
@@ -26,7 +27,9 @@ import React from "react";
           </div>
           <div>
             <img
-              src="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
+              // src="https://d22po4pjz3o32e.cloudfront.net/placeholder-image.svg"
+              src={image}
+
               className="w-full rounded-image object-cover"
               alt="Relume placeholder image"
             />
